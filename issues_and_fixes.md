@@ -34,3 +34,15 @@
 ### Unified Feature Pipeline (`pipelines/feature_pipeline.py`)
 * Consolidated `clean_timestamps()`, `impute_missing()`, and `add_features()` into a single modular script (`pipelines/feature_pipeline.py`) ready for hourly GitHub Actions automation.
 * Added cyclical time features (`hour`, `day_of_week`, `month`, `is_weekend`), cyclical wind direction (`wind_dir_sin`, `wind_dir_cos`), past-only rolling means (`3h`, `6h`, `24h`), and 1-hour rate-of-change (`diff(1)`), dropping the first 23 warm-up rows (`4,321 rows × 49 columns`) and saving to `data/processed/karachi_features_clean.csv`.
+
+## Day 4: Target Engineering & Hopsworks Feature Store
+
+### Target Variables (`pipelines/build_targets.py`)
+* Verified 0 hourly timestamp gaps across 4,321 rows before applying `shift(-24)` so every target maps strictly +24 hours ahead.
+* Created 9 targets: `target_aqi`, `target_temp`, `target_precip_mm`, `target_rain_prob`, `target_humidity`, `target_uv_index`, `target_wind_speed`, plus cyclical wind targets `target_wind_dir_sin` and `target_wind_dir_cos`.
+* Separated the last 24 rows (whose +24h targets are `NaN`) into `data/processed/karachi_inference_latest.csv` for forecasting, leaving `4,297` complete training rows.
+
+### Hopsworks Feature Store Issues & Fixes (`pipelines/upload_to_hopsworks.py`)
+* **Issue 1 (`FeatureStoreException: Cannot use time_travel_format='DELTA'`):** Hopsworks v5 defaults to Delta format, which requires the `deltalake` package. Fixed by passing `time_travel_format="HUDI"` in `fs.get_or_create_feature_group()`.
+* **Issue 2 (`ModuleNotFoundError: Confluent Kafka package not found`):** `fg.insert()` requires Kafka client dependencies to stream rows into the online/offline feature store. Fixed by installing `confluent-kafka` and adding it to `requirements.txt`.
+* **Verification & Backfill (`pipelines/verify_hopsworks.py`, `pipelines/backfill.py`):** Verified `fg.read()` returns `(4297, 58)` matching the uploaded dataset, and consolidated the full backfill flow into `pipelines/backfill.py`.
