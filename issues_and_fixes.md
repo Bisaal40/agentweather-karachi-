@@ -46,3 +46,14 @@
 * **Issue 1 (`FeatureStoreException: Cannot use time_travel_format='DELTA'`):** Hopsworks v5 defaults to Delta format, which requires the `deltalake` package. Fixed by passing `time_travel_format="HUDI"` in `fs.get_or_create_feature_group()`.
 * **Issue 2 (`ModuleNotFoundError: Confluent Kafka package not found`):** `fg.insert()` requires Kafka client dependencies to stream rows into the online/offline feature store. Fixed by installing `confluent-kafka` and adding it to `requirements.txt`.
 * **Verification & Backfill (`pipelines/verify_hopsworks.py`, `pipelines/backfill.py`):** Verified `fg.read()` returns `(4297, 58)` matching the uploaded dataset, and consolidated the full backfill flow into `pipelines/backfill.py`.
+
+## Day 5: Exploratory Data Analysis (`notebooks/01_eda.ipynb`)
+
+### Key Findings & Data Quality Verification
+* **Dataset Coverage:** Verified `4,297` hourly rows × `58` columns spanning `179.00 days` (`2026-06-03` to `2026-11-29`) loaded directly from Hopsworks Feature Group `karachi_weather_features` (`v1`), with `0.00%` missing values across all columns.
+* **Diurnal & Timezone Sanity Check (`Asia/Karachi`):** Hourly averages confirmed physically accurate cycles for Karachi—**Peak UV at `12:00` PKT (`6.64`)**, **Peak Temperature at `13:00` PKT (`31.83°C`)**, and **Peak Humidity at `04:00` PKT (`82.45%`)**—proving zero timezone shift errors.
+* **Seasonal & Wind Patterns:** Prevailing south-westerly Arabian Sea breezes (`220°–270°`) keep summer/monsoon humidity high (`70%–95%`), shifting in October–November toward drier north-easterly winds (`0°–90°`) with higher particulate/AQI spikes.
+* **Outliers & Zero-Inflation Modeling Caveat:**
+  * Upper-tail spikes in `us_aqi` and `precipitation` represent genuine post-monsoon pollution episodes and monsoon rainfall rather than sensor glitches, so all outliers were retained.
+  * **Rain Zero-Inflation (~88.9% zeros):** Roughly `88.9%` of hours have `0.0 mm` precipitation (`11.1%` rainy hours). Standard regression models risk predicting all zeros while still scoring low overall MAE, so Day 6+ model evaluation must explicitly track error on non-zero rainy hours as well as overall metrics.
+* **Saved Figures:** Exported 10 publication-ready charts to `figures/` (`01_aqi_trend_dist.png` through `10_aqi_categories_and_rain_zeros.png`) for the Streamlit dashboard and final report.
