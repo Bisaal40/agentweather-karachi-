@@ -57,3 +57,18 @@
   * Upper-tail spikes in `us_aqi` and `precipitation` represent genuine post-monsoon pollution episodes and monsoon rainfall rather than sensor glitches, so all outliers were retained.
   * **Rain Zero-Inflation (~88.9% zeros):** Roughly `88.9%` of hours have `0.0 mm` precipitation (`11.1%` rainy hours). Standard regression models risk predicting all zeros while still scoring low overall MAE, so Day 6+ model evaluation must explicitly track error on non-zero rainy hours as well as overall metrics.
 * **Saved Figures:** Exported 10 publication-ready charts to `figures/` (`01_aqi_trend_dist.png` through `10_aqi_categories_and_rain_zeros.png`) for the Streamlit dashboard and final report.
+
+
+## Day 6: Time-Based Split, Evaluation Framework & Ridge Baseline (`notebooks/02_modeling.ipynb`)
+
+### Chronological Train / Validation Split (Zero Shuffling)
+* **Train Set (80%):** `3,437` rows (`~143.2 days`, `2026-06-03 18:00:00+00:00` to `2026-10-24 22:00:00+00:00`).
+* **Validation Set (20%):** `860` rows (`~35.8 days / ~5.1 weeks`, `2026-10-24 23:00:00+00:00` to `2026-11-29 18:00:00+00:00`).
+* Verified zero temporal overlap between splits and fit `StandardScaler` strictly on `X_train` only.
+
+### Baseline & Ridge Model Findings (`reports/model_results.csv`)
+* **Reusable Evaluation Module (`models/evaluate.py`):** Created `evaluate_predictions()` and `evaluate_model()` returning `RMSE`, `MAE`, and `R²` across all 9 `+24h` targets.
+* **Ridge vs. Naive Persistence:**
+  * Ridge outperformed Naive Persistence on `target_aqi` (`RMSE: 12.3860` vs. `15.6037`) and `target_precip_mm` (`RMSE: 0.0633` vs. `0.0741`), confirming valid feature-to-target alignment without data leakage.
+  * Ridge had higher error than persistence on non-linear diurnal targets (`target_uv_index` `0.3798` vs. `0.1386`, `target_temp` `1.3033` vs. `1.2080`) and seasonal rain probability (`31.1228` vs. `11.8125`) because linear regression extrapolates summer monsoon slopes into drier late-autumn validation weeks. Tree-based models (Random Forest) and time-series models (SARIMAX/Prophet) in Day 7 will address these non-linearities.
+* **Saved Artifacts:** Saved `reports/model_results.csv`, `standard_scaler.joblib`, `feature_cols.joblib`, and 9 `ridge_*.joblib` models in `models/saved/`.
