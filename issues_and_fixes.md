@@ -72,3 +72,21 @@
   * Ridge outperformed Naive Persistence on `target_aqi` (`RMSE: 12.3860` vs. `15.6037`) and `target_precip_mm` (`RMSE: 0.0633` vs. `0.0741`), confirming valid feature-to-target alignment without data leakage.
   * Ridge had higher error than persistence on non-linear diurnal targets (`target_uv_index` `0.3798` vs. `0.1386`, `target_temp` `1.3033` vs. `1.2080`) and seasonal rain probability (`31.1228` vs. `11.8125`) because linear regression extrapolates summer monsoon slopes into drier late-autumn validation weeks. Tree-based models (Random Forest) and time-series models (SARIMAX/Prophet) in Day 7 will address these non-linearities.
 * **Saved Artifacts:** Saved `reports/model_results.csv`, `standard_scaler.joblib`, `feature_cols.joblib`, and 9 `ridge_*.joblib` models in `models/saved/`.
+
+
+
+
+## Day 7: Random Forest, Feature Importance & SARIMAX Modeling (`notebooks/02_modeling.ipynb`)
+
+### Model Comparison & Why Certain Models Trail Baseline on Specific Metrics
+* **US AQI (`target_aqi`):** **Ridge (`RMSE: 12.3860`)** clearly beats Naive Persistence (`15.6037`), SARIMAX (`16.4694`), and Random Forest (`16.7840`). Multi-feature linear combinations of `pm2_5_roll_mean_24h`, `pm2_5`, `relative_humidity_2m_roll_mean_24h`, and `wind_speed_10m` generalize best across the autumn AQI rise.
+* **Temperature (`target_temp`):** **SARIMAX (`RMSE: 1.2433°C`)** beats Ridge (`1.3033°C`) and Random Forest (`1.9892°C`) by explicitly modeling the 24-hour seasonal diurnal cycle. Decision trees trail on validation temperature because tree leaves cannot extrapolate below the warmer summer/monsoon training range (`June–Oct`) into cooler late-November nights (`18°C`).
+* **Precipitation (`target_precip_mm` & `target_rain_prob`):** **Random Forest (`RMSE: 0.0549 mm`)** achieves the lowest rainfall error, whereas `target_rain_prob` is heavily zero-inflated (~88.9% dry hours, with almost zero rain in the November validation window), causing models trained on summer monsoon rain to slightly over-predict rain probability compared to persistence.
+* **Humidity & Wind (`target_humidity`, `target_wind_speed`, `target_wind_dir_*`):** Karachi's abrupt seasonal shift from humid south-westerly monsoon sea breezes (`70%–95%` humidity) in training to dry north-easterly inland winds (`10%–40%` humidity) in validation creates distribution shift, making 24-hour persistence difficult to beat without multi-year seasonal training data.
+
+### Bug Caught & Fixed in SARIMAX Evaluation
+* **Issue (`dynamic=t + 1` Leakage):** Passing global index `t + 1` to `get_prediction(start=t + 1, end=t + 24, dynamic=...)` in `statsmodels` treated `dynamic` as a relative offset, peeking at actual validation rows up to `t + 23` and producing unrealistically low RMSE (`0.3171°C`).
+* **Fix:** Changed to `dynamic=0` so all 24 forecast steps run strictly out-of-sample from timestamp `t`, yielding true `+24h` validation RMSE (`1.2433°C`).
+
+### Saved Artifacts
+* Exported `figures/12_rf_feature_importance.png`, updated `reports/model_results.csv` with all 4 models, and saved 9 `rf_*.joblib` and 3 `sarimax_*.joblib` models in `models/saved/`.
