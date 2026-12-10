@@ -1,3 +1,5 @@
-pip install statsmodels
-torch
-shap
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.4.6
+joblib==1.6.0
+scikit-learn==1.9.1
