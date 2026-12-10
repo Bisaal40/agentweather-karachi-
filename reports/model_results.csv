@@ -29,3 +29,12 @@ random_forest,target_wind_dir_cos,0.4104,0.3412,0.5375
 sarimax,target_temp,1.2433,0.9928,0.9059
 sarimax,target_humidity,19.8245,16.7623,0.3038
 sarimax,target_aqi,16.4694,12.8055,0.0494
+lstm,target_aqi,14.1269,11.5193,0.3157
+lstm,target_temp,2.101,1.6179,0.7284
+lstm,target_precip_mm,0.0527,0.0074,0.0282
+lstm,target_rain_prob,10.6727,4.9093,-0.2032
+lstm,target_humidity,22.5531,17.3307,0.1111
+lstm,target_uv_index,0.7372,0.4082,0.8624
+lstm,target_wind_speed,2.8271,2.2409,-0.0909
+lstm,target_wind_dir_sin,0.75,0.5368,-0.2995
+lstm,target_wind_dir_cos,0.427,0.3176,0.4968

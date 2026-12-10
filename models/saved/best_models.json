@@ -1,0 +1,11 @@
+{
+  "target_aqi": "Ridge",
+  "target_temp": "Naive_Persistence",
+  "target_precip_mm": "lstm",
+  "target_rain_prob": "lstm",
+  "target_humidity": "Naive_Persistence",
+  "target_uv_index": "Naive_Persistence",
+  "target_wind_speed": "lstm",
+  "target_wind_dir_sin": "Naive_Persistence",
+  "target_wind_dir_cos": "Naive_Persistence"
+}

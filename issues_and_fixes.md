@@ -90,3 +90,16 @@
 
 ### Saved Artifacts
 * Exported `figures/12_rf_feature_importance.png`, updated `reports/model_results.csv` with all 4 models, and saved 9 `rf_*.joblib` and 3 `sarimax_*.joblib` models in `models/saved/`.
+
+## Day 8: PyTorch LSTM, Best Model Selection (`best_models.json`) & SHAP Explainability
+
+### Multi-Output LSTM (`notebooks/02_modeling.ipynb`)
+* Built sliding-window 3D sequences (`samples × 24 hours × 48 features`) in strict chronological order (`shuffle=False`), fitting `StandardScaler` on both `X_train` and `y_train` strictly on the training split to prevent leakage.
+* Trained a compact 2-layer PyTorch `WeatherLSTM` (`64` hidden units + Linear layer outputting all 9 targets simultaneously) with `Adam` (`lr=1e-3`), `MSELoss`, and early stopping on validation loss (`patience=7`), then inverse-transformed predictions back to physical units.
+* **Observation:** On ~3,400 hourly rows with a strong autumn seasonal shift, linear (`Ridge`) and statistical (`SARIMAX`) models outperformed the deep neural network on several targets—a well-known small-sample tabular/time-series behavior documented in `reports/model_results.csv`.
+
+### Per-Metric Best Model Selection (`models/saved/best_models.json`)
+* Programmatically selected the lowest-RMSE trained model for each target that beat `Naive_Persistence` (falling back to `Naive_Persistence` where seasonal distribution shift made baseline strongest) and saved the mapping to `models/saved/best_models.json`.
+
+### SHAP Explainability (`figures/13_*.png` – `16_*.png`)
+* Ran `shap.TreeExplainer` on a 300-row validation sample of the Random Forest models and exported Beeswarm and Bar summary plots for both Temperature (+24h) and US AQI (+24h) to `figures/` for the Streamlit dashboard.
