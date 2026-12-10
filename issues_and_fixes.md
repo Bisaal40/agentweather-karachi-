@@ -103,3 +103,13 @@
 
 ### SHAP Explainability (`figures/13_*.png` – `16_*.png`)
 * Ran `shap.TreeExplainer` on a 300-row validation sample of the Random Forest models and exported Beeswarm and Bar summary plots for both Temperature (+24h) and US AQI (+24h) to `figures/` for the Streamlit dashboard.
+
+## Day 9: +24h Inference Pipeline, Forecast Ledger & LangGraph Agent (`pipelines/forecast.py`, `agents/`)
+
+### Forecast Generation & Cumulative Ledger (`pipelines/forecast.py`)
+* Built `generate_24h_forecast()` to read `models/saved/best_models.json`, dynamically load each target's winning model (`Ridge`, `random_forest`, `sarimax`, `lstm`, or `Naive_Persistence`), predict `+24h` ahead on the latest 24 inference rows (`karachi_inference_latest.csv`), enforce physical bounds (`rain_probability` clipped to `0–100%`, `precipitation_mm >= 0`), and reconstruct `0°–360°` wind direction via `np.arctan2(sin, cos)`.
+* Implemented `append_to_forecast_ledger()` to append every forecast run (`created_at, target_time, metric, value`) to `data/forecast_ledger.csv` without overwriting previous history.
+
+### Deterministic Alert Engine & LangGraph Orchestration (`agents/alert.py`, `agents/graph.py`)
+* Centralized all warning thresholds in `ALERT_THRESHOLDS` (`aqi_sensitive: 101`, `aqi_unhealthy: 151`, `uv_high: 8.0`, `temp_heat: 40.0`, `rain_prob_high: 60.0`, `precip_mm_heavy: 5.0`, `wind_speed_high: 35.0`) with deterministic `if/else` rules generating 3 tailored advisories (`general_public`, `sensitive_groups`, `outdoor_workers`).
+* Connected `forecast_node` and `alert_node` inside a compiled LangGraph `StateGraph` (`START -> forecast_node -> alert_node -> END`) and verified realistic Karachi late-autumn/December temperatures (`~18°C–30°C`) and daytime UV peaks.
