@@ -4,8 +4,15 @@ import hopsworks
 import pandas as pd
 import requests
 from dotenv import load_dotenv
+import csv
+
 
 load_dotenv()
+os.makedirs("app/data", exist_ok=True)
+LOG = "app/data/agent_call_log.csv"
+if not os.path.exists(LOG):
+    with open(LOG, "w", newline="", encoding="utf-8") as f:
+        csv.writer(f).writerow(["time", "prompt", "response", "latency_s", "status", "error"])
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT_DIR not in sys.path:
