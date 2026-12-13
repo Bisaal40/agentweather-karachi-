@@ -20,8 +20,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install torch --index-url https://pytorch.org
-          pip install groq langgraph requests python-dotenv hopsworks confluent-kafka
+          pip install torch groq langgraph requests python-dotenv hopsworks confluent-kafka
       - name: Run hourly forecast, alerts, and report pipeline
         env:
           OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
@@ -31,7 +30,7 @@ jobs:
         run: python pipelines/run_hourly.py
       - name: Commit updated dashboard snapshots to GitHub
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "actions@github.com"
           git config --local user.name "github-actions[bot]"
           git add -f app/data/latest_forecast.csv app/data/latest_alerts.json app/data/latest_report.txt app/data/latest_report.json app/data/agent_call_log.csv
           git diff --staged --quiet || (git commit -m "chore: hourly Karachi forecast & alerts update" && git push)
