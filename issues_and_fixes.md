@@ -113,3 +113,10 @@
 ### Deterministic Alert Engine & LangGraph Orchestration (`agents/alert.py`, `agents/graph.py`)
 * Centralized all warning thresholds in `ALERT_THRESHOLDS` (`aqi_sensitive: 101`, `aqi_unhealthy: 151`, `uv_high: 8.0`, `temp_heat: 40.0`, `rain_prob_high: 60.0`, `precip_mm_heavy: 5.0`, `wind_speed_high: 35.0`) with deterministic `if/else` rules generating 3 tailored advisories (`general_public`, `sensitive_groups`, `outdoor_workers`).
 * Connected `forecast_node` and `alert_node` inside a compiled LangGraph `StateGraph` (`START -> forecast_node -> alert_node -> END`) and verified realistic Karachi late-autumn/December temperatures (`~18°C–30°C`) and daytime UV peaks.
+
+## Day 11: Groq News Briefing Agent, Fallback Template, Call Logging & Dashboard Polish
+
+### Groq Model Deprecation & Reasoning Token Fix (`agents/report_agent.py`)
+* **Issue 1 (`NotFoundError: model_not_found`):** Both `llama-3.1-8b-instant` and `llama-3.3-70b-versatile` returned `404` on the Groq free tier. Switched `DEFAULT_GROQ_MODEL` to **`openai/gpt-oss-20b`**.
+* **Issue 2 (Empty Content on Reasoning Model):** `openai/gpt-oss-20b` exhausted `max_tokens=600` on internal reasoning tokens, leaving `message.content` empty. Fixed by setting `reasoning_effort="low"` and `max_tokens=2000`.
+* **Fallback & Call Logging:** Wrapped the Groq API call in a `15s` timeout `try/except` block with a deterministic f-string fallback template (`build_fallback_report()`), logging every call (`time`, `prompt`, `response`, `latency`, `status`, `error`) to `data/agent_call_log.csv` and verified both `success` and `401 AuthenticationError` failure rows.
