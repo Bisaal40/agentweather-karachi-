@@ -143,7 +143,8 @@ def generate_weather_report(
 
     t0 = time.perf_counter()
     try:
-        client = Groq(api_key=api_key, timeout=timeout_sec)
+        client = Groq(api_key=api_key, timeout=timeout_sec, max_retries=3)
+
         response = client.chat.completions.create(
             model=model,
             messages=[
