@@ -1,111 +1,16 @@
 time,prompt,response,latency,status,error
-2026-12-13 13:04:50+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-01 00:00:00+05:00 to 2026-12-01 23:00:00+05:00.
+2026-12-13 15:39:21+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-13 21:00:00+05:00 to 2026-12-14 20:00:00+05:00.
 
 Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 21.0°C, Max 30.5°C, Average 25.2°C
-- US Air Quality Index (AQI): Min 94, Max 109, Average 100
-- Relative Humidity: Min 17%, Max 35%, Average 27%
-- Peak UV Index: 5.2
-- Rain Probability (Max): 8% | Total Expected Precipitation: 0.03 mm
-- Wind Speed: Average 9.1 km/h, Peak 11.7 km/h | Prevailing Direction: 50° (NE)
-- Active Health & Weather Alerts:
-- Air Quality (AQI) (MODERATE): Peak 108.6 US AQI at 2026-12-01 19:00:00+05:00
-
-Structure the briefing in 2 concise paragraphs:
-1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24 h Forecast, 1 Dec 2026)**  
-From midnight to 11 pm local time, Karachi will enjoy a warm, dry spell. Temperatures will swing from a low of 21.0 °C at 4 am to a high of 30.5 °C at 4 pm, averaging 25.2 °C. The sky will remain mostly clear, with a peak UV Index of 5.2, indicating moderate sun exposure. Relative humidity will stay low, ranging between 17 % and 35 % (average 27 %). Winds will be light and steady from the northeast at an average speed of 9.1 km/h, peaking at 11.7 km/h. Rain is unlikely, with a maximum 8 % chance and only 0.03 mm of expected precipitation.
-
-**Air‑Quality Update**  
-The US Air Quality Index will stay in the moderate range, with a minimum of 94 and a maximum of 109 (average 100). A health alert is in effect for the evening, as the AQI peaked at 108.6 at 7 pm. Residents with respiratory or heart conditions, the elderly, and children should limit prolonged outdoor activity, especially after 6 pm, and consider wearing a mask if they need to be outside. Staying hydrated and avoiding strenuous exercise during peak UV hours will help mitigate health risks.",1.103,success,
-2026-12-13 13:10:16+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-01 00:00:00+05:00 to 2026-12-01 23:00:00+05:00.
-
-Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 21.0°C, Max 30.5°C, Average 25.2°C
-- US Air Quality Index (AQI): Min 94, Max 109, Average 100
-- Relative Humidity: Min 17%, Max 35%, Average 27%
-- Peak UV Index: 5.2
-- Rain Probability (Max): 8% | Total Expected Precipitation: 0.03 mm
-- Wind Speed: Average 9.1 km/h, Peak 11.7 km/h | Prevailing Direction: 50° (NE)
-- Active Health & Weather Alerts:
-- Air Quality (AQI) (MODERATE): Peak 108.6 US AQI at 2026-12-01 19:00:00+05:00
-
-Structure the briefing in 2 concise paragraphs:
-1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24 h, 1 Dec 2026)**  
-From midnight to 11 pm local time, Karachi will enjoy a warm, dry spell. Temperatures will swing from a low of 21.0 °C at 3 am to a high of 30.5 °C at 4 pm, averaging 25.2 °C. The sky will remain mostly clear, with a peak UV index of 5.2. Relative humidity will stay low, ranging between 17 % and 35 % (average 27 %). Winds will be light and steady from the northeast at 50°, averaging 9.1 km/h and peaking at 11.7 km/h. Rain is unlikely, with a maximum 8 % chance and only 0.03 mm of expected precipitation.
-
-**Air‑Quality Update**  
-The US AQI will hover in the moderate range, with a minimum of 94 and a maximum of 109, averaging 100. A health alert is in effect: the AQI peaked at 108.6 at 7 pm. Residents with respiratory or heart conditions, the elderly, and children should limit prolonged outdoor activity, especially during the evening. Keep windows closed, use air‑purifiers if available, and consider wearing a mask if you must be outside during peak hours.",1.235,success,
-2026-12-13 13:15:48+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-01 00:00:00+05:00 to 2026-12-01 23:00:00+05:00.
-
-Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 21.0°C, Max 30.5°C, Average 25.2°C
-- US Air Quality Index (AQI): Min 94, Max 109, Average 100
-- Relative Humidity: Min 17%, Max 35%, Average 27%
-- Peak UV Index: 5.2
-- Rain Probability (Max): 8% | Total Expected Precipitation: 0.03 mm
-- Wind Speed: Average 9.1 km/h, Peak 11.7 km/h | Prevailing Direction: 50° (NE)
-- Active Health & Weather Alerts:
-- Air Quality (AQI) (MODERATE): Peak 108.6 US AQI at 2026-12-01 19:00:00+05:00
-
-Structure the briefing in 2 concise paragraphs:
-1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.",,0.451,failed,"AuthenticationError: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
-2026-12-13 13:16:51+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-01 00:00:00+05:00 to 2026-12-01 23:00:00+05:00.
-
-Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 21.0°C, Max 30.5°C, Average 25.2°C
-- US Air Quality Index (AQI): Min 94, Max 109, Average 100
-- Relative Humidity: Min 17%, Max 35%, Average 27%
-- Peak UV Index: 5.2
-- Rain Probability (Max): 8% | Total Expected Precipitation: 0.03 mm
-- Wind Speed: Average 9.1 km/h, Peak 11.7 km/h | Prevailing Direction: 50° (NE)
-- Active Health & Weather Alerts:
-- Air Quality (AQI) (MODERATE): Peak 108.6 US AQI at 2026-12-01 19:00:00+05:00
-
-Structure the briefing in 2 concise paragraphs:
-1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24 h Forecast, 1 Dec 2026)**  
-From midnight to 11 pm local time, Karachi will enjoy a warm, dry spell. Temperatures will swing between a low of 21.0 °C and a high of 30.5 °C, averaging 25.2 °C. The sky will remain mostly clear, with a peak UV Index of 5.2. Relative humidity will stay low, ranging from 17 % to 35 % (average 27 %). Winds will be light and steady from the northeast at an average speed of 9.1 km/h, peaking at 11.7 km/h. Rain is unlikely, with a maximum probability of 8 % and a total expected precipitation of only 0.03 mm.
-
-**Air‑Quality Update**  
-The US Air Quality Index will stay in the moderate range, with a minimum of 94, a maximum of 109, and an average of 100. A peak AQI of 108.6 is forecast for 7 pm, triggering the active “Air Quality (AQI) – Moderate” alert. Residents with asthma, allergies, or respiratory conditions should limit prolonged outdoor activity after 7 pm and consider wearing a mask if they need to be outside. Otherwise, normal daily activities can proceed with minimal concern.",0.808,success,
-2026-12-13 13:26:45+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-01 00:00:00+05:00 to 2026-12-01 23:00:00+05:00.
-
-Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 21.0°C, Max 30.5°C, Average 25.2°C
-- US Air Quality Index (AQI): Min 94, Max 109, Average 100
-- Relative Humidity: Min 17%, Max 35%, Average 27%
-- Peak UV Index: 5.2
-- Rain Probability (Max): 8% | Total Expected Precipitation: 0.03 mm
-- Wind Speed: Average 9.1 km/h, Peak 11.7 km/h | Prevailing Direction: 50° (NE)
-- Active Health & Weather Alerts:
-- Air Quality (AQI) (MODERATE): Peak 108.6 US AQI at 2026-12-01 19:00:00+05:00
-
-Structure the briefing in 2 concise paragraphs:
-1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24 h Forecast, 1 Dec 2026)**  
-From midnight to 11 pm local time, Karachi will enjoy a mild day with temperatures ranging from a low of 21.0 °C to a high of 30.5 °C, averaging 25.2 °C. Skies will remain mostly clear, allowing a peak UV Index of 5.2. Relative humidity will stay low, between 17 % and 35 %, averaging 27 %. Winds will be light and steady from the northeast at an average speed of 9.1 km/h, peaking at 11.7 km/h. Rain is unlikely, with a maximum 8 % chance and a total expected precipitation of only 0.03 mm.
-
-**Air‑Quality Update**  
-The US Air Quality Index will stay in the moderate range, with a minimum of 94, a maximum of 109, and an average of 100. A peak AQI of 108.6 is expected at 7 pm, triggering the active “Air Quality (AQI) – Moderate” alert. Residents with respiratory or heart conditions should limit prolonged outdoor activity during the evening peak and consider wearing a mask if they need to be outside. Otherwise, normal daily activities can proceed with minimal concern.",1.269,success,
-2026-12-13 14:30:57+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-13 20:00:00+05:00 to 2026-12-14 19:00:00+05:00.
-
-Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 16.6°C, Max 26.6°C, Average 21.6°C
-- US Air Quality Index (AQI): Min 78, Max 128, Average 102
-- Relative Humidity: Min 22%, Max 68%, Average 49%
+- Temperature: Min 16.6°C, Max 26.6°C, Average 21.5°C
+- US Air Quality Index (AQI): Min 78, Max 128, Average 101
+- Relative Humidity: Min 22%, Max 68%, Average 47%
 - Peak UV Index: 4.8
-- Rain Probability (Max): 11% | Total Expected Precipitation: 0.12 mm
-- Wind Speed: Average 7.5 km/h, Peak 10.7 km/h | Prevailing Direction: 122° (ESE)
+- Rain Probability (Max): 8% | Total Expected Precipitation: 0.07 mm
+- Wind Speed: Average 6.8 km/h, Peak 10.6 km/h | Prevailing Direction: 123° (ESE)
 - Active Health & Weather Alerts:
 - Air Quality (AQI) (MODERATE): Peak 127.6 US AQI at 2026-12-13 21:00:00+05:00
 
 Structure the briefing in 2 concise paragraphs:
 1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24 h, 13 Dec 2026 20:00 – 14 Dec 2026 19:00 +05:00)**  
-The next 24 hours will see a mild day with temperatures ranging from a low of 16.6 °C to a high of 26.6 °C, averaging 21.6 °C. Skies will be partly cloudy, with a peak UV Index of 4.8. Relative humidity will swing between 22 % and 68 %, averaging 49 %. Winds will be light to moderate, averaging 7.5 km/h with a peak of 10.7 km/h from the ESE (122°). Rain is unlikely, with a maximum probability of 11 % and a total expected precipitation of only 0.12 mm.
-
-**Air‑Quality & Health Advisory**  
-The US AQI will remain in the moderate range, peaking at 128 (127.6 at 21:00 h). The average AQI for the period is 102, with a minimum of 78. Residents with respiratory or cardiovascular conditions should limit prolonged outdoor activity, especially during the peak hour. Keep indoor air fresh and consider wearing a mask if you need to be outside for extended periods.",1.143,success,
+2. Air quality summary and actionable health guidance based on the active alerts above.",,1.311,failed,APIConnectionError: Connection error.
