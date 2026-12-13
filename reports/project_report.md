@@ -79,6 +79,17 @@ The dataset was split chronologically without shuffling into an **80% training s
 * **Audience-Specific Guidance:** Every triggered alert generates tailored recommendations for **General Public**, **Sensitive Groups (Asthma, Elderly, Children)**, and **Outdoor Workers**.
 * **LLM News Briefing & Resilience (`agents/report_agent.py`):** Uses Groq (`openai/gpt-oss-20b`, `reasoning_effort="low"`, `15s` timeout) grounded strictly in verified forecast statistics, falling back automatically to a deterministic f-string template if the API fails and logging every call to `agent_call_log.csv`.
 
+### Agent Performance & Alert Trigger Examples (`agent_call_log.csv`)
+Across local validation and pipeline runs (`data/agent_call_log.csv`), the Report Agent recorded the following reliability and latency metrics:
+
+| Agent Metric | Value | Notes |
+| :--- | :---: | :--- |
+| **Total LLM Calls Logged** | **6** | Recorded with timestamps, prompts, responses, latency, and error traces |
+| **Successful Groq Calls (`status = success`)** | **5** | Generated via `openai/gpt-oss-20b` (`reasoning_effort="low"`, `0.808 s – 1.269 s`) |
+| **Failed Calls (`status = failed`)** | **1** | Intentional invalid API key resilience test (`401 AuthenticationError` at `0.451 s`) |
+| **Fallback Recovery Rate** | **100%** | Automatically fell back to `build_fallback_report()` with zero pipeline crashes |
+| **Average Response Latency** | **1.002 s** | Fast sub-1.3s end-to-end briefing generation |
+
 ---
 
 ## 8. Issues and Fixes (Real Engineering Challenges Resolved)
