@@ -1,6 +1,7 @@
 import html
 import json
 import os
+import re
 
 import altair as alt
 import pandas as pd
@@ -120,12 +121,15 @@ div[data-baseweb="tab-highlight"], div[data-baseweb="tab-border"] { display: non
 .aw-hero .pill { background: rgba(255,255,255,.2); border-radius: 12px; padding: 8px 14px; font-size: 13px; font-weight: 600; }
 
 /* ---------- Report card ---------- */
-.aw-report { background: #fff; border: 1px solid #DCE9F1; border-radius: 22px; padding: 24px 26px; height: 100%; min-height: 330px; }
-.aw-report .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 10px; flex-wrap: wrap; }
-.aw-report h3 { margin: 0; font-size: 18px; font-weight: 700; }
-.aw-tag { font-size: 12px; font-weight: 600; background: #E8F4FC; color: #0369A1; padding: 4px 10px; border-radius: 999px; }
-.aw-report p { font-size: 15px; line-height: 1.65; color: #1F3B50; margin: 0 0 12px; max-width: 70ch; }
-.aw-report .stamp { font-size: 12px; color: #5B7285; margin-top: 8px; }
+.aw-report { background: #fff; border: 1px solid #DCE9F1; border-radius: 22px; padding: 26px 30px; height: 100%; min-height: 330px; box-sizing: border-box; text-align: left; }
+.aw-report .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 10px; flex-wrap: wrap; }
+.aw-report .ttl { display: flex; align-items: center; gap: 12px; }
+.aw-report .ic { width: 36px; height: 36px; border-radius: 10px; background: #E8F4FC; display: grid; place-items: center; font-size: 18px; flex: 0 0 auto; }
+.aw-report h3 { margin: 0; padding: 0; font-size: 18px; font-weight: 700; line-height: 1.2; }
+.aw-tag { font-size: 12px; font-weight: 600; background: #E8F4FC; color: #0369A1; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.aw-report p { font-size: 15px; line-height: 1.7; color: #1F3B50; margin: 0 0 14px; padding: 0; width: 100%; max-width: none; text-align: left; }
+.aw-report p:last-of-type { margin-bottom: 0; }
+.aw-report .stamp { font-size: 12px; color: #5B7285; margin-top: 16px; padding-top: 12px; border-top: 1px solid #E6F0F6; }
 
 /* ---------- Section titles ---------- */
 .aw-h { font-size: 18px; font-weight: 700; margin: 26px 0 12px; display: flex; align-items: baseline; gap: 10px; }
@@ -145,20 +149,22 @@ div[data-baseweb="tab-highlight"], div[data-baseweb="tab-border"] { display: non
 .aw-hr.now .r { color: #fff; }
 
 /* ---------- Metric tiles ---------- */
-.aw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
-.aw-tile { background: #fff; border: 1px solid #DCE9F1; border-radius: 20px; padding: 18px 20px; }
-.aw-tile .top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; color: #5B7285; }
-.aw-tile .top .ico { font-size: 20px; }
-.aw-tile .val { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; margin: 8px 0 2px; color: #0F2A3D; }
+.aw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+@media (max-width: 1000px) { .aw-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .aw-grid { grid-template-columns: 1fr; } }
+.aw-tile { background: #fff; border: 1px solid #DCE9F1; border-radius: 20px; padding: 20px 18px 16px;
+  display: flex; flex-direction: column; align-items: center; text-align: center; }
+.aw-tile .top { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; font-weight: 600; color: #5B7285; }
+.aw-tile .top .ico { font-size: 24px; line-height: 1; }
+.aw-tile .val { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; margin: 8px 0 6px; color: #0F2A3D; line-height: 1.1; }
 .aw-tile .val small { font-size: 15px; font-weight: 600; color: #5B7285; margin-left: 3px; }
-.aw-tile .status { font-size: 13px; font-weight: 700; display: inline-block; padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
-.aw-tile .foot { font-size: 12px; color: #5B7285; margin-top: 10px; font-weight: 500; }
-.aw-scale { position: relative; height: 10px; border-radius: 999px; }
+.aw-tile .status { font-size: 12.5px; font-weight: 700; display: inline-block; padding: 4px 12px; border-radius: 999px; margin-bottom: 14px; }
+.aw-tile .vis { width: 100%; min-height: 84px; display: flex; align-items: center; justify-content: center; }
+.aw-tile .foot { font-size: 12px; color: #5B7285; margin-top: auto; padding-top: 12px; font-weight: 500; line-height: 1.4; }
+.aw-scale { position: relative; height: 10px; border-radius: 999px; width: 100%; }
 .aw-scale .dot { position: absolute; top: 50%; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 4px solid #0F2A3D; transform: translate(-50%, -50%); box-shadow: 0 1px 4px rgba(0,0,0,.25); }
-.aw-bar { height: 10px; border-radius: 999px; background: #E6F0F6; overflow: hidden; }
+.aw-bar { height: 10px; border-radius: 999px; background: #E6F0F6; overflow: hidden; width: 100%; }
 .aw-bar > div { height: 100%; border-radius: 999px; }
-.aw-row { display: flex; align-items: center; gap: 16px; }
-.aw-ring { flex: 0 0 auto; }
 
 /* ---------- Alert cards ---------- */
 .aw-alert { background: #fff; border: 1px solid #DCE9F1; border-left: 8px solid; border-radius: 18px; padding: 20px 22px; margin-bottom: 16px; }
@@ -279,6 +285,19 @@ def fmt_time(ts: str) -> str:
         return str(ts)
 
 
+
+def humanize_times(text: str) -> str:
+    """Turn 2026-12-13 23:00:00+05:00 into 11:00 PM, 13 Dec."""
+    return re.sub(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}", lambda m: fmt_time(m.group(0)), text)
+
+
+def fmt_updated(ts: str) -> str:
+    try:
+        return pd.to_datetime(ts, utc=True).tz_convert("Asia/Karachi").strftime("%I:%M %p, %d %b").lstrip("0") + " PKT"
+    except Exception:
+        return str(ts)
+
+
 def ring(pct: float, color: str, label: str) -> str:
     c = 2 * 3.14159 * 34
     dash = max(0, min(100, pct)) / 100 * c
@@ -315,9 +334,10 @@ def compass(deg: float) -> str:
 
 def tile(icon, name, value, unit, status, color, visual, foot) -> str:
     return (
-        f'<div class="aw-tile"><div class="top"><span>{name}</span><span class="ico">{icon}</span></div>'
+        f'<div class="aw-tile"><div class="top"><span class="ico">{icon}</span><span>{name}</span></div>'
         f'<div class="val">{value}<small>{unit}</small></div>'
-        f'<span class="status" style="{tint(color)}">{status}</span>{visual}'
+        f'<span class="status" style="{tint(color)}">{status}</span>'
+        f'<div class="vis">{visual}</div>'
         f'<div class="foot">{foot}</div></div>'
     )
 
@@ -429,10 +449,11 @@ with tab_forecast:
     with col_report:
         if report_text:
             badge = "AI written (Groq)" if report_source == "groq" else "Auto summary"
-            paras = "".join(f"<p>{html.escape(p.strip())}</p>" for p in report_text.split("\n\n") if p.strip())
+            clean = humanize_times(report_text)
+            paras = "".join(f"<p>{html.escape(p.strip())}</p>" for p in re.split(r"\n\s*\n", clean) if p.strip())
             h(f"""
-            <div class="aw-report"><div class="head"><h3>📰 Karachi weather report</h3><span class="aw-tag">{badge}</span></div>
-            {paras}<div class="stamp">Updated {html.escape(str(alerts_data.get('generated_at_utc', 'N/A')))} UTC</div></div>
+            <div class="aw-report"><div class="head"><div class="ttl"><span class="ic">📰</span><h3>Karachi weather report</h3></div><span class="aw-tag">{badge}</span></div>
+            {paras}<div class="stamp">Updated {fmt_updated(alerts_data.get('generated_at_utc', ''))}</div></div>
             """)
         else:
             st.info("Weather report not generated yet. Run `python agents/graph.py` to generate `latest_report.txt`.")
@@ -460,6 +481,8 @@ with tab_forecast:
     rain_label = "Unlikely" if curr["rain_probability"] < 30 else "Possible" if curr["rain_probability"] < 60 else "Likely"
     rain_color = "#22C55E" if rain_label == "Unlikely" else "#F59E0B" if rain_label == "Possible" else "#0284C7"
     precip_total = pivot_df["precipitation_mm"].sum()
+    hum_txt = f"{curr['humidity']:.0f}%"
+    rain_txt = f"{curr['rain_probability']:.0f}%"
 
     tiles = [
         tile("🌡️", "Temperature", f"{curr['temperature']:.1f}", "°C", cond, SKY,
@@ -469,13 +492,11 @@ with tab_forecast:
              scale(curr["aqi"] / 300 * 100, AQI_STOPS),
              f"{nxt['aqi'] - curr['aqi']:+.0f} next hour · peak {pivot_df['aqi'].max():.0f}"),
         tile("💧", "Humidity", f"{curr['humidity']:.0f}", "%", hum_label, TEAL,
-             f'<div class="aw-row">{ring(curr["humidity"], TEAL, f"{curr["humidity"]:.0f}%")}'
-             f'<div class="foot" style="margin:0">Moisture in the air</div></div>',
+             ring(curr["humidity"], TEAL, hum_txt),
              f"{nxt['humidity'] - curr['humidity']:+.0f}% next hour"),
         tile("☔", "Rain chance", f"{curr['rain_probability']:.0f}", "%", rain_label, rain_color,
-             f'<div class="aw-row">{ring(curr["rain_probability"], "#0284C7", f"{curr["rain_probability"]:.0f}%")}'
-             f'<div class="foot" style="margin:0">Highest today: {rain_max:.0f}%</div></div>',
-             f"Expected rain: {precip_total:.2f} mm in 24h"),
+             ring(curr["rain_probability"], "#0284C7", rain_txt),
+             f"Highest today {rain_max:.0f}% · {precip_total:.2f} mm expected"),
         tile("🕶️", "UV index", f"{curr['uv_index']:.1f}", "", uv_label, uv_color,
              scale(curr["uv_index"] / 12 * 100, UV_STOPS),
              f"{nxt['uv_index'] - curr['uv_index']:+.1f} next hour · peak {pivot_df['uv_index'].max():.1f}"),
@@ -489,8 +510,8 @@ with tab_forecast:
              f'<div class="aw-bar"><div style="width:{min(curr["wind_speed"] / 50 * 100, 100):.0f}%;background:#14B8A6"></div></div>',
              f"{nxt['wind_speed'] - curr['wind_speed']:+.1f} km/h next hour"),
         tile("🧭", "Wind direction", f"{wind_deg:.0f}°", f" {deg_to_compass(wind_deg)}", f"From the {deg_to_compass(wind_deg)}", "#6366F1",
-             f'<div class="aw-row">{compass(wind_deg)}<div class="foot" style="margin:0">Arrow shows where the wind is heading</div></div>',
-             f"Next hour: {nxt['wind_direction']:.0f}° ({deg_to_compass(float(nxt['wind_direction']))})"),
+             compass(wind_deg),
+             f"Arrow = where it blows to · next hr {nxt['wind_direction']:.0f}° ({deg_to_compass(float(nxt['wind_direction']))})"),
     ]
     h(f'<div class="aw-grid">{"".join(tiles)}</div>')
 
