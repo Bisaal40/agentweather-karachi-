@@ -60,6 +60,7 @@ html, body, [class*="css"], .stApp, button, input, select, textarea {
   font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif !important;
 }
 .stApp { background: linear-gradient(180deg, #E6F4FB 0%, #F1F7FB 340px); color: #0F2A3D; }
+header[data-testid="stHeader"], #MainMenu, footer { display: none !important; }
 .block-container { max-width: 1180px; padding-top: 84px !important; padding-bottom: 48px; }
 h1, h2, h3, h4 { letter-spacing: -0.01em; color: #0F2A3D; }
 
