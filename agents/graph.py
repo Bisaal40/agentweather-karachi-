@@ -66,8 +66,6 @@ def alert_node(state: WeatherAgentState) -> dict[str, Any]:
     return {"alerts": triggered_alerts}
 
 LATEST_REPORT_TXT = os.path.join(APP_DATA_DIR, "latest_report.txt")
-ROOT_CALL_LOG_CSV = os.path.join(ROOT_DIR, "data", "agent_call_log.csv")
-APP_CALL_LOG_CSV = os.path.join(APP_DATA_DIR, "agent_call_log.csv")
 
 def report_node(state: WeatherAgentState) -> dict[str, Any]:
     print("[LangGraph -> report_node] Generating Karachi weather news briefing...")
@@ -93,14 +91,7 @@ def report_node(state: WeatherAgentState) -> dict[str, Any]:
     with open(LATEST_REPORT_JSON, "w", encoding="utf-8") as f:
         json.dump(report_payload, f, indent=2)
 
-    # 3. Copy latest call log snapshot to app/data/agent_call_log.csv for Streamlit Cloud
-    if os.path.exists(ROOT_CALL_LOG_CSV):
-        shutil.copy2(ROOT_CALL_LOG_CSV, APP_CALL_LOG_CSV)
-
-    return {
-        "report": report_text,
-        "report_source": source,
-    }
+   
 
 def build_weather_graph():
     builder = StateGraph(WeatherAgentState)

@@ -23,7 +23,6 @@ ALERTS_JSON = os.path.join(ROOT_DIR, "app", "data", "latest_alerts.json")
 REPORT_TXT = os.path.join(ROOT_DIR, "app", "data", "latest_report.txt")
 REPORT_JSON = os.path.join(ROOT_DIR, "app", "data", "latest_report.json")
 APP_CALL_LOG_CSV = os.path.join(ROOT_DIR, "app", "data", "agent_call_log.csv")
-ROOT_CALL_LOG_CSV = os.path.join(ROOT_DIR, "data", "agent_call_log.csv")
 RESULTS_CSV = os.path.join(ROOT_DIR, "reports", "model_results.csv")
 FIG_DIR = os.path.join(ROOT_DIR, "figures")
 
@@ -228,11 +227,10 @@ def load_text_report(txt_path: str, json_path: str) -> tuple[str, str]:
     return text, source
 
 
-@st.cache_data(ttl=300)
-def load_call_log(app_log: str, root_log: str) -> pd.DataFrame:
-    target = app_log if os.path.exists(app_log) else root_log
-    if os.path.exists(target):
-        df = pd.read_csv(target)
+@st.cache_data(ttl=60)
+def load_call_log(app_log: str) -> pd.DataFrame:
+    if os.path.exists(app_log):
+        df = pd.read_csv(app_log)
         return df.tail(10).iloc[::-1].reset_index(drop=True)
     return pd.DataFrame()
 
@@ -400,7 +398,7 @@ if not os.path.exists(FORECAST_CSV) or not os.path.exists(ALERTS_JSON):
 forecast_df = load_forecast(FORECAST_CSV)
 alerts_data = load_alerts(ALERTS_JSON)
 report_text, report_source = load_text_report(REPORT_TXT, REPORT_JSON)
-call_log_df = load_call_log(APP_CALL_LOG_CSV, ROOT_CALL_LOG_CSV)
+call_log_df = load_call_log(APP_CALL_LOG_CSV)
 triggered_alerts = alerts_data.get("alerts", [])
 
 pivot_df = forecast_df.pivot(index="timestamp", columns="metric", values="forecast").sort_index()
