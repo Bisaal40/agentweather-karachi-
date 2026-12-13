@@ -1,16 +1,16 @@
 time,prompt,response,latency,status,error
-2026-12-13 15:50:20+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-13 21:00:00+05:00 to 2026-12-14 20:00:00+05:00.
+2026-12-13 17:47:16+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-13 23:00:00+05:00 to 2026-12-14 22:00:00+05:00.
 
 Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
-- Temperature: Min 16.6°C, Max 26.6°C, Average 21.5°C
-- US Air Quality Index (AQI): Min 78, Max 128, Average 101
-- Relative Humidity: Min 22%, Max 68%, Average 47%
+- Temperature: Min 16.6°C, Max 26.6°C, Average 21.4°C
+- US Air Quality Index (AQI): Min 78, Max 118, Average 97
+- Relative Humidity: Min 22%, Max 63%, Average 45%
 - Peak UV Index: 4.8
-- Rain Probability (Max): 8% | Total Expected Precipitation: 0.07 mm
-- Wind Speed: Average 6.8 km/h, Peak 10.6 km/h | Prevailing Direction: 123° (ESE)
+- Rain Probability (Max): 13% | Total Expected Precipitation: 0.13 mm
+- Wind Speed: Average 8.0 km/h, Peak 11.0 km/h | Prevailing Direction: 136° (SE)
 - Active Health & Weather Alerts:
-- Air Quality (AQI) (MODERATE): Peak 127.6 US AQI at 2026-12-13 21:00:00+05:00
+- Air Quality (AQI) (MODERATE): Peak 118.4 US AQI at 2026-12-13 23:00:00+05:00
 
 Structure the briefing in 2 concise paragraphs:
 1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
-2. Air quality summary and actionable health guidance based on the active alerts above.",,1.555,failed,APIConnectionError: Connection error.
+2. Air quality summary and actionable health guidance based on the active alerts above.",,1.314,failed,APIConnectionError: Connection error.
