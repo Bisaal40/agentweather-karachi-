@@ -120,3 +120,12 @@
 * **Issue 1 (`NotFoundError: model_not_found`):** Both `llama-3.1-8b-instant` and `llama-3.3-70b-versatile` returned `404` on the Groq free tier. Switched `DEFAULT_GROQ_MODEL` to **`openai/gpt-oss-20b`**.
 * **Issue 2 (Empty Content on Reasoning Model):** `openai/gpt-oss-20b` exhausted `max_tokens=600` on internal reasoning tokens, leaving `message.content` empty. Fixed by setting `reasoning_effort="low"` and `max_tokens=2000`.
 * **Fallback & Call Logging:** Wrapped the Groq API call in a `15s` timeout `try/except` block with a deterministic f-string fallback template (`build_fallback_report()`), logging every call (`time`, `prompt`, `response`, `latency`, `status`, `error`) to `data/agent_call_log.csv` and verified both `success` and `401 AuthenticationError` failure rows.
+
+
+## Day 12: Automated Hourly GitHub Actions Pipeline (`.github/workflows/hourly.yml`, `pipelines/run_hourly.py`)
+
+### Unified Hourly Execution & Cloud Runner Fixes
+* **Unified Script (`pipelines/run_hourly.py`):** Combined live Open-Meteo weather/AQI ingestion (`past_days=5`), AQICN live station verification, Day 3 feature engineering, Hopsworks Feature Store sync, and LangGraph agent execution (`forecast_node -> alert_node -> report_node`) into a single command.
+* **Issue 1 (`ModuleNotFoundError: No module named 'torch'` in GitHub Actions):** Added `torch` to the workflow dependency install step and made `pipelines/forecast.py` lazy-import `torch` and pad the initial 23-hour LSTM sequence window from inference rows when `/data/processed/karachi_training_ready.csv` is absent on the cloud runner.
+* **Issue 2 (Cloud-Safe SARIMAX Fallback):** Added a fallback to `ridge_{target_col}.joblib` in `pipelines/forecast.py` when the 428 MB local SARIMAX `.joblib` files are excluded from Git.
+* **Automated Dashboard Sync (`permissions: contents: write`):** Configured `.github/workflows/hourly.yml` (`cron: '0 * * * *'` + `workflow_dispatch`) to automatically commit and push updated `app/data/` snapshots (`latest_forecast.csv`, `latest_alerts.json`, `latest_report.txt`, `latest_report.json`, `agent_call_log.csv`, and `forecast_ledger.csv`) so Streamlit Community Cloud stays updated automatically. Note: GitHub Actions `schedule` triggers can run 10–30 minutes after the top of the hour depending on runner load, which is normal behavior. Daily retraining (`train.yml`) is deferred to Phase 2.
