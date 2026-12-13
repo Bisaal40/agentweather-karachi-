@@ -71,10 +71,6 @@ def report_node(state: WeatherAgentState) -> dict[str, Any]:
     print("[LangGraph -> report_node] Generating Karachi weather news briefing...")
     forecast_df = pd.DataFrame(state["forecast"])
     alerts_list = state.get("alerts", [])
-    if os.path.exists(APP_CALL_LOG_CSV) and not os.path.exists(ROOT_CALL_LOG_CSV):
-                 os.makedirs(os.path.dirname(ROOT_CALL_LOG_CSV), exist_ok=True)
-                 shutil.copy2(APP_CALL_LOG_CSV, ROOT_CALL_LOG_CSV)
-
     report_text, source = generate_weather_report(forecast_df, alerts_list)
 
     os.makedirs(APP_DATA_DIR, exist_ok=True)
