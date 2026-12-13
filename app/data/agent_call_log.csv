@@ -29,3 +29,22 @@ Use ONLY the exact verified figures provided below. Do NOT invent, round differe
 Structure the briefing in 2 concise paragraphs:
 1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
 2. Air quality summary and actionable health guidance based on the active alerts above.",,3.18,failed,APIConnectionError: Connection error.
+2026-12-13 21:16:40+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-14 03:00:00+05:00 to 2026-12-15 02:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 16.6°C, Max 26.6°C, Average 21.1°C
+- US Air Quality Index (AQI): Min 79, Max 110, Average 93
+- Relative Humidity: Min 26%, Max 63%, Average 44%
+- Peak UV Index: 4.8
+- Rain Probability (Max): 14% | Total Expected Precipitation: 0.14 mm
+- Wind Speed: Average 9.9 km/h, Peak 11.3 km/h | Prevailing Direction: 137° (SE)
+- Active Health & Weather Alerts:
+- Air Quality (AQI) (MODERATE): Peak 109.9 US AQI at 2026-12-14 03:00:00+05:00
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24‑hour outlook)**  
+From 14 Dec 2026 03:00 +05:00 to 15 Dec 2026 02:00 +05:00, temperatures will swing between a low of 16.6 °C and a high of 26.6 °C, averaging 21.1 °C. Skies will remain partly cloudy with a peak UV index of 4.8. Relative humidity will range from 26 % to 63 %, averaging 44 %. Winds will be light‑to‑moderate, averaging 9.9 km/h with a peak of 11.3 km/h from the southeast (137°). Rain is unlikely, with a maximum 14 % chance and a total expected precipitation of only 0.14 mm.
+
+**Air‑Quality & Health Advisory**  
+The US AQI will stay in the moderate range, peaking at 109.9 at 03:00 +05:00. Average AQI for the period is 93, with a minimum of 79 and a maximum of 110. Residents with respiratory or heart conditions, the elderly, and children should limit prolonged outdoor activity, especially during the early‑morning peak. Staying hydrated and wearing a mask can help reduce exposure. No additional health alerts are in effect beyond the moderate AQI warning.",0.585,success,
