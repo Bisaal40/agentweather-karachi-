@@ -11,7 +11,7 @@ load_dotenv()
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FORECAST_CSV = os.path.join(ROOT_DIR, "app", "data", "latest_forecast.csv")
 ALERTS_JSON = os.path.join(ROOT_DIR, "app", "data", "latest_alerts.json")
-CALL_LOG_CSV = os.path.join(ROOT_DIR, "data", "agent_call_log.csv")
+CALL_LOG_CSV = os.path.join(ROOT_DIR, "app", "data", "agent_call_log.csv")
 
 DEFAULT_GROQ_MODEL = "openai/gpt-oss-20b"
 
@@ -134,7 +134,7 @@ def generate_weather_report(
     Returns: (report_text, source) where source is 'groq' or 'fallback'.
     """
     prompt = build_weather_prompt(forecast_df, alerts)
-    api_key = os.getenv("GROQ_API_KEY")
+    api_key = (os.getenv("GROQ_API_KEY") or "").strip()
 
     if not api_key:
         err_msg = "GROQ_API_KEY missing from environment"
@@ -143,7 +143,7 @@ def generate_weather_report(
 
     t0 = time.perf_counter()
     try:
-        client = Groq(api_key=api_key, timeout=timeout_sec, max_retries=3)
+        client = Groq(api_key=api_key, timeout=timeout_sec, max_retries=1)
 
         response = client.chat.completions.create(
             model=model,
@@ -171,7 +171,7 @@ def generate_weather_report(
 
     except Exception as exc:
         latency = time.perf_counter() - t0
-        err_msg = f"{type(exc).__name__}: {exc}"
+        err_msg = f"{type(exc).__name__}: {exc} | cause: {repr(exc.__cause__)}"
         log_llm_call(prompt=prompt, response="", latency=latency, status="failed", error=err_msg)
         return build_fallback_report(forecast_df, alerts), "fallback"
 
