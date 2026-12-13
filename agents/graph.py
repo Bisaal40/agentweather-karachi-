@@ -15,6 +15,9 @@ from agents.alert import evaluate_alerts
 from agents.report_agent import generate_weather_report
 from pipelines.forecast import INFERENCE_PATH, generate_24h_forecast
 
+_BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+APP_CALL_LOG_CSV = os.path.join(_BASE, "app", "data", "agent_call_log.csv")
+ROOT_CALL_LOG_CSV = os.path.join(_BASE, "data", "agent_call_log.csv")
 APP_DATA_DIR = os.path.join(ROOT_DIR, "app", "data")
 LATEST_FORECAST_CSV = os.path.join(APP_DATA_DIR, "latest_forecast.csv")
 LATEST_ALERTS_JSON = os.path.join(APP_DATA_DIR, "latest_alerts.json")
@@ -72,7 +75,6 @@ def report_node(state: WeatherAgentState) -> dict[str, Any]:
     forecast_df = pd.DataFrame(state["forecast"])
     alerts_list = state.get("alerts", [])
     report_text, source = generate_weather_report(forecast_df, alerts_list)
-
     os.makedirs(APP_DATA_DIR, exist_ok=True)
     # 1. Save plain text report to app/data/latest_report.txt
     with open(LATEST_REPORT_TXT, "w", encoding="utf-8") as f:
