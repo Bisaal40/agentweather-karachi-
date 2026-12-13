@@ -39,6 +39,10 @@ def forecast_node(state: WeatherAgentState) -> dict[str, Any]:
 
     os.makedirs(APP_DATA_DIR, exist_ok=True)
     forecast_df.to_csv(LATEST_FORECAST_CSV, index=False)
+    ROOT_LEDGER_CSV = os.path.join(ROOT_DIR, "data", "forecast_ledger.csv")
+    APP_LEDGER_CSV = os.path.join(APP_DATA_DIR, "forecast_ledger.csv")
+    if os.path.exists(ROOT_LEDGER_CSV):
+        shutil.copy2(ROOT_LEDGER_CSV, APP_LEDGER_CSV)
 
     return {
         "features": features_records,

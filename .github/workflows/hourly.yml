@@ -34,3 +34,4 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add -f app/data/latest_forecast.csv app/data/latest_alerts.json app/data/latest_report.txt app/data/latest_report.json app/data/agent_call_log.csv
           git diff --staged --quiet || (git commit -m "chore: hourly Karachi forecast & alerts update" && git push)
+          git add -f app/data/latest_forecast.csv app/data/latest_alerts.json app/data/latest_report.txt app/data/latest_report.json app/data/agent_call_log.csv app/data/forecast_ledger.csv
