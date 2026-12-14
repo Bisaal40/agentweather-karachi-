@@ -1,5 +1,6 @@
-**Weather Briefing – Karachi (24‑hour outlook)**  
-From 11:00 h on 14 Dec 2026 to 10:00 h on 15 Dec 2026, temperatures will swing between a low of 14.8 °C and a high of 26.6 °C, averaging 20.8 °C. Skies will remain mostly clear with a peak UV index of 4.8, indicating moderate sun exposure. Relative humidity will range from 26 % to 54 %, averaging 41 %. Winds will be light to moderate, averaging 10.4 km/h with a peak of 12.1 km/h from the 211° (SSW) direction. Rain is unlikely, with a maximum probability of 8 % and a total expected precipitation of only 0.01 mm.
+**Karachi Weather Briefing – 14 Dec 2026 11:00 – 15 Dec 2026 10:00 (UTC+5)**  
 
-**Air‑Quality & Health Update**  
-The US Air Quality Index will stay within safe limits, ranging from 81 to 99 and averaging 91. With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to keep windows closed during peak UV hours. Overall, Karachi’s 24‑hour forecast remains comfortable and safe for the public.
+Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging from a low of **14.8 °C** to a high of **26.6 °C** (average **20.8 °C**). Skies will be partly cloudy, giving a peak UV Index of **4.8**. Relative humidity will stay moderate, between **26 %** and **54 %** (average **41 %**). Winds will be light‑moderate, averaging **10.4 km/h** with a peak of **12.1 km/h** from the **211° (SSW)** direction. Rain is unlikely, with a maximum probability of **8 %** and a total expected precipitation of only **0.01 mm**.
+
+**Air Quality & Health Guidance**  
+The US Air Quality Index will range from **81** to **99**, averaging **91**—all values within the “moderate” safe threshold. No health or weather alerts are active. Residents can continue normal outdoor activities; however, those with respiratory sensitivities may wish to limit prolonged exposure during peak UV times. No special precautions are required.
