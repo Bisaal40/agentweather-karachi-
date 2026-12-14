@@ -1,5 +1,7 @@
-**Weather Briefing – Karachi (24 h)**  
-From 14 Dec 2026 16:00 to 15 Dec 2026 15:00, Karachi will enjoy a mild day with temperatures ranging from a low of **15.0 °C** to a high of **26.3 °C** (average **20.8 °C**). Skies will be partly cloudy, giving a peak UV Index of **4.8**—moderate sun exposure. Relative humidity will stay between **25 %** and **66 %** (average **41 %**), while winds will blow from the south at an average speed of **10.1 km/h**, peaking at **11.9 km/h**. Rain is unlikely, with a maximum probability of **17 %** and a total expected precipitation of only **0.12 mm**.
+**Karachi Weather Briefing – 14 Dec 2026 17:00 to 15 Dec 2026 16:00**
 
-**Air‑Quality & Health Update**  
-The US Air Quality Index will stay within safe limits, ranging from a minimum of **80** to a maximum of **97** (average **89**). With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to keep windows closed during peak wind periods.
+Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging from a low of 15.0 °C to a high of 26.2 °C, averaging 20.8 °C. Skies will be partly cloudy, with a peak UV Index of 4.8, indicating moderate sun exposure. Relative humidity will stay between 25 % and 66 %, averaging 40 %. Winds will be light and steady from the south‑southeast at an average speed of 10.0 km/h, peaking at 11.9 km/h. Rain is unlikely, with a maximum probability of 17 % and a total expected precipitation of only 0.12 mm.
+
+**Air Quality & Health Advisory**
+
+The US Air Quality Index will remain within safe limits, with values ranging from 80 to 97 and an average of 89. Relative humidity and wind conditions are favorable, and no health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, but those with respiratory sensitivities should still wear masks if desired. Overall, the air quality and weather conditions are comfortable and safe for the general public.
