@@ -127,3 +127,22 @@ Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging
 **Air Quality & Health Advisory**
 
 The US Air Quality Index will remain within safe limits, with values ranging from 80 to 97 and an average of 89. Relative humidity and wind conditions are favorable, and no health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, but those with respiratory sensitivities should still wear masks if desired. Overall, the air quality and weather conditions are comfortable and safe for the general public.",0.496,success,
+2026-12-15 00:34:16+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-15 06:00:00+05:00 to 2026-12-16 05:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 14.9°C, Max 26.1°C, Average 20.7°C
+- US Air Quality Index (AQI): Min 80, Max 117, Average 94
+- Relative Humidity: Min 25%, Max 66%, Average 39%
+- Peak UV Index: 4.8
+- Rain Probability (Max): 10% | Total Expected Precipitation: 0.05 mm
+- Wind Speed: Average 9.9 km/h, Peak 10.9 km/h | Prevailing Direction: 85° (E)
+- Active Health & Weather Alerts:
+- Air Quality (AQI) (MODERATE): Peak 117.1 US AQI at 2026-12-15 20:00:00+05:00
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (15 Dec 2026 06:00 – 16 Dec 2026 05:00)**  
+The next 24 hours will see a mild day with temperatures ranging from a low of 14.9 °C to a high of 26.1 °C, averaging 20.7 °C. Skies will be partly cloudy, with a peak UV Index of 4.8. Relative humidity will stay moderate, between 25 % and 66 %, averaging 39 %. Winds will be light and easterly, averaging 9.9 km/h with a peak of 10.9 km/h from 85°. Rain is unlikely, with a maximum probability of 10 % and a total expected precipitation of only 0.05 mm.
+
+**Air‑Quality Update**  
+The AQI will remain in the moderate range, with a peak of 117.1 at 20:00 h on 15 Dec. The average AQI for the period is 94, with a minimum of 80. Residents with asthma, allergies, or respiratory conditions should limit prolonged outdoor activity, especially during the evening peak. Keep windows closed, use air‑purifiers if available, and stay hydrated. For the general public, normal outdoor activities are safe, but those with sensitive health conditions may wish to take precautions.",0.461,success,
