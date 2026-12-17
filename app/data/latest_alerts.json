@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-17 15:38:39+00:00",
+  "generated_at_utc": "2026-12-17 20:18:38+00:00",
   "alert_count": 1,
   "alerts": [
     {
       "category": "Air Quality (AQI)",
       "severity": "MODERATE",
-      "trigger_value": "102.5 US AQI",
+      "trigger_value": "102.6 US AQI",
       "peak_time": "2026-12-18 18:00:00+05:00",
       "messages": {
-        "general_public": "Moderate-to-sensitive air quality in Karachi (peak AQI 102 around 2026-12-18 18:00:00+05:00). Sensitive individuals should pace heavy outdoor exercise.",
-        "sensitive_groups": "Air quality reaches unhealthy levels for sensitive groups (AQI 102). People with asthma, children, and older adults should reduce strenuous outdoor activity.",
-        "outdoor_workers": "Elevated dust/particulates (AQI 102). Consider wearing a protective mask during dusty roadside or construction work."
+        "general_public": "Moderate-to-sensitive air quality in Karachi (peak AQI 103 around 2026-12-18 18:00:00+05:00). Sensitive individuals should pace heavy outdoor exercise.",
+        "sensitive_groups": "Air quality reaches unhealthy levels for sensitive groups (AQI 103). People with asthma, children, and older adults should reduce strenuous outdoor activity.",
+        "outdoor_workers": "Elevated dust/particulates (AQI 103). Consider wearing a protective mask during dusty roadside or construction work."
       }
     }
   ]
