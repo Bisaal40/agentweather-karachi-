@@ -413,3 +413,22 @@ From 13:00 UTC+5 on 19 Dec to 12:00 UTC+5 on 20 Dec, Karachi will enjoy 
 
 **Air‑Quality Update**  
 The US Air Quality Index (AQI) will remain in the moderate range, with a minimum of 100, a maximum of 130, and an average of 118. A peak AQI of 129.8 is forecast for 00:00 UTC+5 on 20 Dec, triggering the active “Air Quality (AQI) – MODERATE” alert. Residents with respiratory or cardiovascular concerns should limit prolonged outdoor activity, especially during the midnight hour, and consider wearing a mask if they need to be outside. For the general public, normal outdoor activities are safe, but those with pre‑existing conditions should take precautions.",0.667,success,
+2026-12-19 13:52:48+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-19 19:00:00+05:00 to 2026-12-20 18:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 16.6°C, Max 26.8°C, Average 21.1°C
+- US Air Quality Index (AQI): Min 118, Max 131, Average 124
+- Relative Humidity: Min 39%, Max 68%, Average 56%
+- Peak UV Index: 4.2
+- Rain Probability (Max): 8% | Total Expected Precipitation: 0.12 mm
+- Wind Speed: Average 7.8 km/h, Peak 8.7 km/h | Prevailing Direction: 169° (S)
+- Active Health & Weather Alerts:
+- Air Quality (AQI) (MODERATE): Peak 130.9 US AQI at 2026-12-20 11:00:00+05:00
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (19 Dec 2026 19:00 – 20 Dec 2026 18:00)**  
+Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging from a low of 16.6 °C to a high of 26.8 °C, averaging 21.1 °C. Skies will be partly cloudy, with a peak UV index of 4.2. Relative humidity will vary between 39 % and 68 %, averaging 56 %. Winds will be light and steady from the south at an average speed of 7.8 km/h, peaking at 8.7 km/h. Rain is unlikely, with a maximum probability of 8 % and a total expected precipitation of only 0.12 mm.
+
+**Air‑Quality Update**  
+The US Air Quality Index will remain in the moderate range, with a minimum of 118, a maximum of 131, and an average of 124. The peak AQI of 130.9 will occur at 11:00 h on 20 Dec. Residents with asthma, allergies, or respiratory conditions should limit prolonged outdoor activity, especially during the peak hour, and consider wearing a mask if sensitive. Otherwise, normal daily activities can proceed with minimal concern.",0.51,success,
