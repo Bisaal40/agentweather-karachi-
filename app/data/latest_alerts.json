@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-20 11:40:19+00:00",
+  "generated_at_utc": "2026-12-20 16:51:39+00:00",
   "alert_count": 1,
   "alerts": [
     {
       "category": "Air Quality (AQI)",
       "severity": "HIGH",
-      "trigger_value": "159.1 US AQI",
+      "trigger_value": "156.3 US AQI",
       "peak_time": "2026-12-21 11:00:00+05:00",
       "messages": {
-        "general_public": "Unhealthy air quality expected in Karachi (peak AQI 159 around 2026-12-21 11:00:00+05:00). Limit prolonged outdoor exertion and keep windows closed.",
-        "sensitive_groups": "High risk for asthma patients, elderly citizens, and children (AQI 159). Stay indoors with filtered/clean air and keep rescue inhalers accessible.",
-        "outdoor_workers": "Unhealthy pollution levels (AQI 159). Wear a well-fitted N95/KN95 mask during outdoor shifts and take frequent indoor breaks."
+        "general_public": "Unhealthy air quality expected in Karachi (peak AQI 156 around 2026-12-21 11:00:00+05:00). Limit prolonged outdoor exertion and keep windows closed.",
+        "sensitive_groups": "High risk for asthma patients, elderly citizens, and children (AQI 156). Stay indoors with filtered/clean air and keep rescue inhalers accessible.",
+        "outdoor_workers": "Unhealthy pollution levels (AQI 156). Wear a well-fitted N95/KN95 mask during outdoor shifts and take frequent indoor breaks."
       }
     }
   ]
