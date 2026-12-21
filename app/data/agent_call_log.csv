@@ -585,3 +585,22 @@ The next 24 hours will bring a mild day with temperatures ranging from a low o
 
 **Air‑Quality Update**  
 The US Air Quality Index (AQI) will range from a minimum of 95 to a maximum of 156, averaging 128. A high‑level alert was triggered at 11:00 UTC on 21 Dec, when AQI peaked at 156.3. Residents with respiratory or cardiovascular conditions, the elderly, and children should limit outdoor activities, especially during the peak hour, and consider wearing masks if venturing outside. Indoor air purifiers and staying hydrated are advised to mitigate exposure.",0.735,success,
+2026-12-21 06:54:23+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-21 12:00:00+05:00 to 2026-12-22 11:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 18.8°C, Max 26.9°C, Average 22.9°C
+- US Air Quality Index (AQI): Min 95, Max 154, Average 114
+- Relative Humidity: Min 38%, Max 95%, Average 70%
+- Peak UV Index: 4.8
+- Rain Probability (Max): 21% | Total Expected Precipitation: 0.07 mm
+- Wind Speed: Average 7.1 km/h, Peak 9.1 km/h | Prevailing Direction: 240° (WSW)
+- Active Health & Weather Alerts:
+- Air Quality (AQI) (HIGH): Peak 153.9 US AQI at 2026-12-21 12:00:00+05:00
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (12 pm 21 Dec – 11 am 22 Dec)**  
+The next 24 hours will see a mild day with temperatures ranging from a low of 18.8 °C to a high of 26.9 °C, averaging 22.9 °C. Skies will be partly cloudy, with a peak UV index of 4.8. Humidity will swing between 38 % and 95 %, averaging 70 %. Winds will be light, averaging 7.1 km/h with a peak of 9.1 km/h from the west‑southwest (240°). Rain is unlikely, with a maximum probability of 21 % and a total expected precipitation of only 0.07 mm.
+
+**Air‑Quality Update**  
+The US AQI will peak at 153.9 (HIGH) at 12:00 pm on 21 Dec, with a daily average of 114 and a minimum of 95. Residents with respiratory or cardiovascular conditions, the elderly, and children should limit outdoor activity, especially during the midday peak. Use masks if venturing outside, and keep indoor air filtered. Stay hydrated and monitor local advisories for any changes.",0.55,success,
