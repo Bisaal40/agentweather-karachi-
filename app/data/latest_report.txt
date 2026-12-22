@@ -1,5 +1,6 @@
-**Weather Briefing – Karachi (24‑hour outlook)**  
-From 05:00 2026‑12‑22 to 04:00 2026‑12‑23, Karachi will enjoy a mild day with temperatures ranging from a low of 15.6 °C to a high of 26.8 °C, averaging 21.3 °C. Skies will be partly clear, giving a peak UV Index of 4.8. Relative humidity will swing between 24 % and 95 %, averaging 43 %. Winds will be light and steady from the southwest at an average speed of 9.7 km/h, peaking at 10.3 km/h. Rain is unlikely, with a maximum probability of 16 % and a total expected precipitation of only 0.09 mm.
+**Karachi Weather Briefing – 22 Dec 2026 11:00 – 23 Dec 2026 10:00 (UTC+5)**  
 
-**Air‑Quality & Health Advisory**  
-The US AQI will remain in the moderate range, with a minimum of 92, a maximum of 118, and an average of 103. The peak AQI of 117.7 occurred at 23:00 2026‑12‑22. Residents with asthma, allergies, or respiratory conditions should limit prolonged outdoor activity, especially during the evening hours when pollution peaks. Keep indoor air filters clean and consider wearing a mask if you need to be outside for extended periods.
+Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging from a low of 15.2 °C to a high of 26.8 °C, averaging 20.6 °C. Skies will remain mostly clear, allowing a peak UV Index of 4.8. Relative humidity will stay modest, between 24 % and 45 %, averaging 32 %. Winds will be light and steady from the south‑southeast at an average speed of 10.0 km/h, peaking at 10.9 km/h. Rain is unlikely, with a maximum probability of 8 % and a total expected precipitation of 0.00 mm.
+
+**Air Quality & Health Advisory**  
+The US Air Quality Index (AQI) will hover between 88 and 118, averaging 102. A moderate alert is in effect, with a peak AQI of 117.9 recorded at 23:00 h on 22 Dec. Residents with respiratory or heart conditions, the elderly, and children should limit prolonged outdoor activity, especially during the evening peak. Indoor air purifiers and masks can help reduce exposure. Stay hydrated and monitor local updates for any changes.
