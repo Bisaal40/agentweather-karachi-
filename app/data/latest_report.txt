@@ -1,5 +1,7 @@
-**Weather Briefing – Karachi (24 Dec 2026 03:00 – 25 Dec 2026 02:00 +05:00)**  
-Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging from a low of 13.5 °C to a high of 24.1 °C, averaging 18.8 °C. Skies will be partly cloudy, giving a peak UV Index of 4.8. Relative humidity will stay moderate, between 24 % and 56 %, averaging 39 %. Winds will be light to moderate, averaging 10.9 km/h with a peak of 12.2 km/h from the south‑southeast (153°). Rain is unlikely, with a maximum probability of 6 % and a total expected precipitation of only 0.05 mm.
+**Karachi Weather Briefing – 24 h Forecast (24 Dec 2026 08:00 – 25 Dec 2026 07:00)**  
 
-**Air‑Quality Update**  
-The US Air Quality Index will remain in the moderate range, with a minimum of 85, a maximum of 108, and an average of 98. A peak AQI of 108.0 is forecast for 24 Dec 2026 22:00 +05:00, triggering the active “Air Quality (AQI) – MODERATE” alert. Residents, especially those with respiratory or cardiovascular conditions, should limit prolonged outdoor activity during the evening peak and consider wearing a mask if they need to be outside. Indoor ventilation should be maintained, and sensitive groups should monitor local AQI updates.
+The next 24 hours will bring mild temperatures, ranging from a low of 13.9 °C to a high of 24.1 °C, with an average of 18.8 °C. Skies will be partly cloudy, and the UV index will peak at 4.8, indicating moderate sun exposure. Relative humidity will stay between 24 % and 55 %, averaging 39 %. Winds will be light and steady from the south‑southeast (154°) at an average speed of 10.3 km/h, peaking at 10.9 km/h. Rain is unlikely, with a maximum 8 % chance and a total expected precipitation of only 0.05 mm.
+
+**Air Quality & Health Guidance**  
+
+Air quality will remain within safe limits, with the US AQI ranging from 75 to 101 and an average of 93. No health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, though those with respiratory sensitivities may still prefer to stay indoors during peak UV hours. Overall, Karachi can expect comfortable, dry conditions with good air quality for the next day.
