@@ -819,3 +819,22 @@ The next 24 hours will bring mild temperatures, ranging from a low of 13.9 �
 **Air Quality & Health Guidance**  
 
 The US Air Quality Index will range from 75 to 101, averaging 88, which falls within the “moderate” category. No health or weather alerts are active, so normal daily activities are safe. Those with respiratory or cardiovascular concerns should still limit prolonged outdoor exertion, but overall conditions remain within safe thresholds.",0.476,success,
+2026-12-24 17:03:34+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-24 23:00:00+05:00 to 2026-12-25 22:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 13.9°C, Max 23.8°C, Average 18.6°C
+- US Air Quality Index (AQI): Min 80, Max 105, Average 90
+- Relative Humidity: Min 21%, Max 50%, Average 37%
+- Peak UV Index: 4.7
+- Rain Probability (Max): 10% | Total Expected Precipitation: 0.08 mm
+- Wind Speed: Average 10.3 km/h, Peak 11.2 km/h | Prevailing Direction: 181° (S)
+- Active Health & Weather Alerts:
+- Air Quality (AQI) (MODERATE): Peak 104.7 US AQI at 2026-12-25 22:00:00+05:00
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Karachi Weather Briefing – 24 h (24 Dec 2026 23:00 to 25 Dec 2026 22:00)**  
+The next 24 hours will see a mild day with temperatures ranging from a low of 13.9 °C to a high of 23.8 °C, averaging 18.6 °C. Skies will be partly cloudy, with a peak UV Index of 4.7. Relative humidity will stay moderate, between 21 % and 50 %, averaging 37 %. Winds will be light and steady from the south at an average speed of 10.3 km/h, peaking at 11.2 km/h. Rain is unlikely, with a maximum 10 % chance and only 0.08 mm of expected precipitation.
+
+**Air Quality & Health Advisory**  
+The US Air Quality Index will remain in the moderate range, with a peak of 104.7 at 22:00 h. Average AQI is 90, with a minimum of 80. Residents with respiratory or cardiovascular concerns should limit prolonged outdoor activity, especially during the evening peak. Keep indoor air fresh, use masks if needed, and stay hydrated. No additional health alerts are in effect.",0.535,success,
