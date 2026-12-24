@@ -838,3 +838,22 @@ The next 24 hours will see a mild day with temperatures ranging from a low of 
 
 **Air Quality & Health Advisory**  
 The US Air Quality Index will remain in the moderate range, with a peak of 104.7 at 22:00 h. Average AQI is 90, with a minimum of 80. Residents with respiratory or cardiovascular concerns should limit prolonged outdoor activity, especially during the evening peak. Keep indoor air fresh, use masks if needed, and stay hydrated. No additional health alerts are in effect.",0.535,success,
+2026-12-24 22:31:10+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-25 04:00:00+05:00 to 2026-12-26 03:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 13.9°C, Max 23.8°C, Average 18.5°C
+- US Air Quality Index (AQI): Min 74, Max 98, Average 87
+- Relative Humidity: Min 21%, Max 50%, Average 36%
+- Peak UV Index: 4.7
+- Rain Probability (Max): 6% | Total Expected Precipitation: 0.04 mm
+- Wind Speed: Average 10.6 km/h, Peak 11.9 km/h | Prevailing Direction: 138° (SE)
+- Active Health & Weather Alerts:
+- None (all weather and air quality metrics remain within safe thresholds).
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (Dec 25 – Dec 26, 2026)**  
+Over the next 24 hours Karachi will enjoy mild, comfortable temperatures, ranging from a low of 13.9 °C at night to a high of 23.8 °C by late afternoon, with an average of 18.5 °C. Skies will be mostly clear, allowing a peak UV Index of 4.7. Relative humidity will stay modest, between 21 % and 50 %, averaging 36 %. Winds will be light and steady from the southeast at an average speed of 10.6 km/h, peaking at 11.9 km/h. Rain is unlikely, with a maximum probability of 6 % and a total expected precipitation of only 0.04 mm.
+
+**Air‑Quality & Health Update**  
+The US Air Quality Index will remain within safe limits, with a minimum of 74, a maximum of 98, and an average of 87. No health or weather alerts are active, so the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, but those with respiratory sensitivities may still wish to keep windows closed during the early morning hours when humidity is lowest.",0.669,success,
