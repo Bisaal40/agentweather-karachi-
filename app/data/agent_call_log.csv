@@ -895,3 +895,22 @@ From 15:00 GMT+5 on 25 Dec to 14:00 GMT+5 on 26 Dec, Karachi will enjoy 
 
 **Air Quality & Health Advisory**  
 The US Air Quality Index will stay within safe limits, ranging from 70 to 98 and averaging 84. With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to limit prolonged exposure during the peak UV period.",0.698,success,
+2026-12-25 17:05:34+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-25 23:00:00+05:00 to 2026-12-26 22:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 13.1°C, Max 23.4°C, Average 18.2°C
+- US Air Quality Index (AQI): Min 71, Max 97, Average 80
+- Relative Humidity: Min 23%, Max 45%, Average 35%
+- Peak UV Index: 4.8
+- Rain Probability (Max): 2% | Total Expected Precipitation: 0.05 mm
+- Wind Speed: Average 11.0 km/h, Peak 12.8 km/h | Prevailing Direction: 162° (SSE)
+- Active Health & Weather Alerts:
+- None (all weather and air quality metrics remain within safe thresholds).
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (24 h)**  
+From 25 Dec 2026 23:00 to 26 Dec 2026 22:00 +05:00, temperatures will swing between a low of 13.1 °C and a high of 23.4 °C, averaging 18.2 °C. Skies will remain mostly clear with a peak UV Index of 4.8, indicating moderate sun exposure. Relative humidity will stay low, ranging from 23 % to 45 % (average 35 %). Winds will be light and steady from the south‑southeast at an average speed of 11.0 km/h, peaking at 12.8 km/h. Rain is unlikely, with a maximum 2 % chance and a total expected precipitation of only 0.05 mm.
+
+**Air‑Quality & Health Update**  
+The US AQI will stay within safe limits, ranging from 71 to 97 and averaging 80. Relative humidity and wind conditions support good dispersion of pollutants. No health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, though those with respiratory sensitivities may still wish to limit prolonged exposure during peak UV periods.",0.576,success,

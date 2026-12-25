@@ -1,5 +1,5 @@
-**Weather Briefing – Karachi (24‑hour)**  
-From 15:00 GMT+5 on 25 Dec to 14:00 GMT+5 on 26 Dec, Karachi will enjoy a mild day with temperatures ranging from a low of 13.1 °C to a high of 23.8 °C, averaging 18.4 °C. The sky will remain mostly clear, with a peak UV Index of 4.8, indicating moderate sun exposure. Relative humidity will stay between 21 % and 45 %, averaging 35 %. Winds will be light and steady from the south at an average speed of 10.3 km/h, peaking at 11.9 km/h. Rain is unlikely, with a maximum probability of 5 % and a total expected precipitation of only 0.05 mm.
+**Weather Briefing – Karachi (24 h)**  
+From 25 Dec 2026 23:00 to 26 Dec 2026 22:00 +05:00, temperatures will swing between a low of 13.1 °C and a high of 23.4 °C, averaging 18.2 °C. Skies will remain mostly clear with a peak UV Index of 4.8, indicating moderate sun exposure. Relative humidity will stay low, ranging from 23 % to 45 % (average 35 %). Winds will be light and steady from the south‑southeast at an average speed of 11.0 km/h, peaking at 12.8 km/h. Rain is unlikely, with a maximum 2 % chance and a total expected precipitation of only 0.05 mm.
 
-**Air Quality & Health Advisory**  
-The US Air Quality Index will stay within safe limits, ranging from 70 to 98 and averaging 84. With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to limit prolonged exposure during the peak UV period.
+**Air‑Quality & Health Update**  
+The US AQI will stay within safe limits, ranging from 71 to 97 and averaging 80. Relative humidity and wind conditions support good dispersion of pollutants. No health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, though those with respiratory sensitivities may still wish to limit prolonged exposure during peak UV periods.
