@@ -1110,3 +1110,22 @@ Over the next 24 hours Karachi will enjoy a mild day with temperatures ranging
 
 **Air Quality & Health Advisory**  
 The US Air Quality Index will stay within safe limits, ranging from 71 to 100 and averaging 84. With no active health or weather alerts, the air quality is considered good for all activities. Residents can continue their usual outdoor plans without special precautions.",0.485,success,
+2026-12-28 04:50:11+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-28 10:00:00+05:00 to 2026-12-29 09:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 11.5°C, Max 22.0°C, Average 15.9°C
+- US Air Quality Index (AQI): Min 71, Max 100, Average 83
+- Relative Humidity: Min 10%, Max 42%, Average 25%
+- Peak UV Index: 4.8
+- Rain Probability (Max): 8% | Total Expected Precipitation: 0.04 mm
+- Wind Speed: Average 10.7 km/h, Peak 11.8 km/h | Prevailing Direction: 142° (SE)
+- Active Health & Weather Alerts:
+- None (all weather and air quality metrics remain within safe thresholds).
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (10 AM 28 Dec 2026 to 9 AM 29 Dec 2026)**  
+The next 24 hours will bring mild temperatures, ranging from a low of 11.5 °C to a high of 22.0 °C, with an average of 15.9 °C. Skies will be partly cloudy, and the UV index will peak at 4.8, indicating moderate sun exposure. Relative humidity will stay low, between 10 % and 42 %, averaging 25 %. Winds will be light and steady from the southeast at an average speed of 10.7 km/h, peaking at 11.8 km/h. Rain is unlikely, with a maximum probability of 8 % and a total expected precipitation of only 0.04 mm.
+
+**Air Quality & Health Advisory**  
+The US Air Quality Index will range from 71 to 100, averaging 83, which falls within the “moderate” category. Relative humidity and wind conditions are favorable, and no health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, though those with respiratory sensitivities may wish to limit prolonged exposure during peak UV hours. Overall, air quality and weather remain within safe thresholds for the general public.",0.581,success,
