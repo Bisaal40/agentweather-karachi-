@@ -1267,3 +1267,22 @@ The next 24 hours will see mild temperatures, ranging from a low of 14.7 °C
 
 **Air‑Quality & Health Update**  
 The US Air Quality Index will stay within safe limits, ranging from 55 to 63 and averaging 57. With no active health or weather alerts, the air quality is considered good. Residents can continue normal outdoor activities, but those with respiratory sensitivities should still wear masks if desired. No additional precautions are required.",0.667,success,
+2026-12-30 18:18:36+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-31 00:00:00+05:00 to 2026-12-31 23:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 14.7°C, Max 21.8°C, Average 17.6°C
+- US Air Quality Index (AQI): Min 55, Max 66, Average 59
+- Relative Humidity: Min 15%, Max 31%, Average 25%
+- Peak UV Index: 4.2
+- Rain Probability (Max): 15% | Total Expected Precipitation: 0.24 mm
+- Wind Speed: Average 13.7 km/h, Peak 14.9 km/h | Prevailing Direction: 54° (NE)
+- Active Health & Weather Alerts:
+- None (all weather and air quality metrics remain within safe thresholds).
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Karachi Weather Briefing – 31 Dec 2026 (00:00 – 23:00 +05:00)**  
+The day will stay mild, with temperatures ranging from a low of 14.7 °C to a high of 21.8 °C, averaging 17.6 °C. Skies will be partly clear, giving a peak UV Index of 4.2. Relative humidity will stay low, between 15 % and 31 %, averaging 25 %. Winds will be gentle, averaging 13.7 km/h with a peak of 14.9 km/h from the northeast (54°). Rain is unlikely, with a maximum 15 % chance and a total expected precipitation of only 0.24 mm.
+
+**Air Quality & Health Advisory**  
+The US Air Quality Index will remain within safe limits, ranging from 55 to 66 and averaging 59. No health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, but those with respiratory sensitivities should still wear masks if desired. Overall, Karachi will experience comfortable, clean air and a pleasant, dry day.",0.571,success,
