@@ -1227,3 +1227,24 @@ Structure the briefing in 2 concise paragraphs:
 For the next 24 hours, Karachi will enjoy a mild day with temperatures ranging from a low of 12.6 °C to a high of 22.9 °C, averaging 17.6 °C. Skies will be partly clear, giving a peak UV Index of 4.8. Relative humidity will stay low, between 12 % and 28 %, averaging 21 %. Winds will be gentle, averaging 13.2 km/h with a peak of 15.3 km/h from the northeast (51°). Rain is unlikely, with a maximum probability of 17 % and a total expected precipitation of only 0.21 mm.
 
 Air quality remains comfortably safe, with the US AQI ranging from 55 to 68 and an average of 61. No health or weather alerts are active, so normal outdoor activities are recommended. Those with respiratory sensitivities may still want to keep indoor air fresh, but overall conditions are well within safe thresholds.",0.657,success,
+2026-12-30 02:28:14+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2026-12-30 08:00:00+05:00 to 2026-12-31 07:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 13.1°C, Max 22.9°C, Average 18.1°C
+- US Air Quality Index (AQI): Min 55, Max 63, Average 58
+- Relative Humidity: Min 12%, Max 30%, Average 21%
+- Peak UV Index: 4.8
+- Rain Probability (Max): 10% | Total Expected Precipitation: 0.09 mm
+- Wind Speed: Average 12.8 km/h, Peak 13.9 km/h | Prevailing Direction: 54° (NE)
+- Active Health & Weather Alerts:
+- None (all weather and air quality metrics remain within safe thresholds).
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Karachi Weather Briefing – 30 Dec 2026 08:00 – 31 Dec 2026 07:00**
+
+Over the next 24 hours Karachi will enjoy mild, comfortable conditions. Temperatures will swing between a low of 13.1 °C and a high of 22.9 °C, averaging 18.1 °C. Skies will remain mostly clear, with a peak UV Index of 4.8, indicating moderate sun exposure. Relative humidity will stay low, ranging from 12 % to 30 % (average 21 %). Winds will be light and steady from the northeast at an average speed of 12.8 km/h, peaking at 13.9 km/h. Rain is unlikely, with a maximum probability of 10 % and a total expected precipitation of only 0.09 mm.
+
+**Air Quality & Health Advisory**
+
+The US Air Quality Index will stay within safe limits, ranging from 55 to 63 and averaging 58. With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to keep windows closed during peak UV hours. Overall, Karachi’s air and weather conditions remain favorable for the coming day.",0.643,success,
