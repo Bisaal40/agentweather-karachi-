@@ -1,5 +1,5 @@
-**Karachi Weather Briefing – 24 h Forecast (16:00 KAR to 15:00 KAR)**  
-The next 24 hours will see a mild day in Karachi, with temperatures ranging from a low of 15.4 °C to a high of 25.2 °C and an average of 19.7 °C. Skies will be partly cloudy, producing a peak UV Index of 4.7, which is moderate. Relative humidity will stay low, between 11 % and 27 %, averaging 20 %. Winds will come from the northeast at an average speed of 12.6 km/h, peaking at 17.1 km/h. Rain is unlikely, with a maximum probability of 53 % and a total expected precipitation of only 0.32 mm.
+**Weather Briefing – Karachi (24 h, 2 Jan 2027)**  
+From midnight to 11 pm local time, Karachi will enjoy a mild day with temperatures ranging from a low of 15.4 °C to a high of 25.4 °C, averaging 19.9 °C. Skies will be partly cloudy, with a peak UV index of 4.7. Relative humidity will stay low, between 11 % and 27 %, averaging 20 %. Winds will be light‑to‑moderate, averaging 16.7 km/h with a peak of 17.7 km/h from the northeast (52°). Rain is unlikely, with a maximum probability of 58 % and a total expected precipitation of 1.20 mm.
 
-**Air Quality & Health Advisory**  
-The US Air Quality Index will remain within safe limits, ranging from 59 to 92 with an average of 72. No health or weather alerts are active. Residents can enjoy outdoor activities without special precautions, though those with respiratory sensitivities may still prefer indoor air‑purifying measures. Overall, the air quality and weather conditions are favorable for normal daily activities.
+**Air‑Quality & Health Update**  
+The US AQI will remain within safe limits, ranging from 59 to 73 and averaging 63. Relative humidity and wind conditions support good air dispersion. No health or weather alerts are active, so normal outdoor activities are recommended. For sensitive groups, a brief indoor break during peak UV hours (around noon) is advised, but overall conditions are comfortable for all residents.
