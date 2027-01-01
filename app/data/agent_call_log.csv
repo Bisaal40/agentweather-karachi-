@@ -1362,3 +1362,22 @@ Over the next 24 hours Karachi will enjoy a mild day, with temperatures rangin
 
 **Air‑Quality & Health Update**  
 The US Air Quality Index will remain within safe limits, ranging from 66 to 91 and averaging 81. With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to keep windows closed during the early morning hours when humidity is lowest.",0.525,success,
+2027-01-01 02:28:42+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2027-01-01 08:00:00+05:00 to 2027-01-02 07:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 13.3°C, Max 24.7°C, Average 19.0°C
+- US Air Quality Index (AQI): Min 60, Max 92, Average 78
+- Relative Humidity: Min 11%, Max 34%, Average 22%
+- Peak UV Index: 4.7
+- Rain Probability (Max): 5% | Total Expected Precipitation: 0.05 mm
+- Wind Speed: Average 11.4 km/h, Peak 13.6 km/h | Prevailing Direction: 57° (ENE)
+- Active Health & Weather Alerts:
+- None (all weather and air quality metrics remain within safe thresholds).
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Karachi Weather Briefing – 24 Hours (01 Jan 2027 08:00 – 02 Jan 2027 07:00)**  
+The day ahead will be mild and dry. Temperatures will swing from a low of 13.3 °C in the early morning to a high of 24.7 °C by late afternoon, averaging 19.0 °C. Skies will remain mostly clear, with a peak UV Index of 4.7, indicating moderate sun exposure. Relative humidity will stay low, ranging from 11 % to 34 % (average 22 %). Winds will be light and steady from the ENE at 57°, averaging 11.4 km/h and peaking at 13.6 km/h. Rain is unlikely, with a maximum 5 % chance and a total expected precipitation of only 0.05 mm.
+
+**Air Quality & Health Guidance**  
+The US Air Quality Index will stay within safe limits, ranging from 60 to 92 and averaging 78. With no active health or weather alerts, the air quality is considered good for all activities. Residents can enjoy outdoor pursuits without special precautions, though those with respiratory sensitivities may still wish to keep windows closed during peak UV hours. Overall, Karachi can expect a comfortable, clear day with minimal environmental concerns.",0.616,success,
