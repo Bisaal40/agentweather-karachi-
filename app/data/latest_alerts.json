@@ -1,5 +1,17 @@
 {
-  "generated_at_utc": "2027-01-02 00:30:47+00:00",
-  "alert_count": 0,
-  "alerts": []
+  "generated_at_utc": "2027-01-02 07:31:41+00:00",
+  "alert_count": 1,
+  "alerts": [
+    {
+      "category": "Rainfall & Wet Weather",
+      "severity": "MODERATE",
+      "trigger_value": "61% prob / 0.1 mm",
+      "peak_time": "2027-01-02 13:00:00+05:00",
+      "messages": {
+        "general_public": "Rain expected in Karachi (up to 61% probability / 0.1 mm around 2027-01-02 13:00:00+05:00). Carry an umbrella and watch for slippery roads or waterlogging.",
+        "sensitive_groups": "Wet and humid weather ahead (61% rain chance). Elderly citizens and children should avoid waterlogged streets and sudden temperature drops.",
+        "outdoor_workers": "Rain advisory (61% probability). Secure electrical equipment, wear non-slip footwear, and pause open-air electrical or height work during showers."
+      }
+    }
+  ]
 }

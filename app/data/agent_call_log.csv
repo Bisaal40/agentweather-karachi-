@@ -1438,3 +1438,22 @@ The day ahead in Karachi will be mild and dry. Temperatures will swing from a lo
 
 **Air Quality & Health Advisory**  
 The US Air Quality Index will stay within safe limits, with a minimum of 58, a maximum of 65, and an average of 61. Relative humidity and wind conditions support good ventilation. No health or weather alerts are active, so the air quality is considered safe for all activities. Outdoor exercise, especially during peak UV times, is recommended with standard sun protection. No special precautions are needed for the general public.",0.439,success,
+2027-01-02 07:31:41+00:00,"Write a short, clear, news-style weather and air quality briefing (120-160 words) for Karachi, Pakistan covering the 24-hour forecast window from 2027-01-02 13:00:00+05:00 to 2027-01-03 12:00:00+05:00.
+
+Use ONLY the exact verified figures provided below. Do NOT invent, round differently, or assume any numbers outside this list:
+- Temperature: Min 17.3°C, Max 25.4°C, Average 20.6°C
+- US Air Quality Index (AQI): Min 58, Max 70, Average 62
+- Relative Humidity: Min 11%, Max 24%, Average 19%
+- Peak UV Index: 4.7
+- Rain Probability (Max): 61% | Total Expected Precipitation: 1.53 mm
+- Wind Speed: Average 18.0 km/h, Peak 18.8 km/h | Prevailing Direction: 50° (NE)
+- Active Health & Weather Alerts:
+- Rainfall & Wet Weather (MODERATE): Peak 61% prob / 0.1 mm at 2027-01-02 13:00:00+05:00
+
+Structure the briefing in 2 concise paragraphs:
+1. Overall 24-hour temperature, sky/UV, humidity, wind, and rain outlook for Karachi.
+2. Air quality summary and actionable health guidance based on the active alerts above.","**Weather Briefing – Karachi (13:00 Jan 2 – 12:00 Jan 3, 2027)**  
+Over the next 24 hours Karachi will enjoy a mild day, with temperatures ranging from a low of 17.3 °C to a high of 25.4 °C and an average of 20.6 °C. Skies will be partly cloudy, allowing a peak UV Index of 4.7. Relative humidity will stay low, between 11 % and 24 %, averaging 19 %. Winds will be moderate, averaging 18.0 km/h from the northeast (50°) and peaking at 18.8 km/h. Rainfall is possible, with a maximum probability of 61 % and a total expected precipitation of 1.53 mm, the heaviest chance occurring at 13:00 Jan 2 +05:00.
+
+**Air Quality & Health Advisory**  
+The US Air Quality Index will range from 58 to 70, averaging 62, indicating moderate air quality. With a moderate rainfall alert in effect, outdoor activities should be limited for those with respiratory or cardiovascular concerns. Stay hydrated, wear a mask if you have pre‑existing conditions, and avoid prolonged exposure during peak wind periods.",0.68,success,
